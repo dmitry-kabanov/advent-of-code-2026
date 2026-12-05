@@ -19,5 +19,7 @@ public class Day02Run {
 
         var task = new Day02Task();
         System.out.println(task.getPathLength(commands));
+
+        System.out.println(task.getLongestPathLength(commands));
     }
 }

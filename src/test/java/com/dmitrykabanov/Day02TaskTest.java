@@ -42,5 +42,47 @@ public class Day02TaskTest {
         Assertions.assertEquals(35, count);
     }
 
+    @Test
+    public void test6() {
+        String commands = "r";
+        int count = sut.getLongestPathLength(commands);
+        Assertions.assertEquals(6, count);
+    }
+
+    @Test
+    public void test7() {
+        String commands = "yr";
+        int count = sut.getLongestPathLength(commands);
+        Assertions.assertEquals(8, count);
+    }
+
+    @Test
+    public void test8() {
+        String commands = "rybryb";
+        int count = sut.getLongestPathLength(commands);
+        Assertions.assertEquals(32, count);
+    }
+
+    @Test
+    public void test9() {
+        String commands = "vrvbvg";
+        int count = sut.getLongestPathLength(commands);
+        Assertions.assertEquals(33, count);
+    }
+
+    @Test
+    public void test10() {
+        String commands = "groovyyoyo";
+        int count = sut.getLongestPathLength(commands);
+        Assertions.assertEquals(55, count);
+    }
+
+    @Test
+    public void test11() {
+        String commands = "roygbvroygbvroygbv";
+        int count = sut.getLongestPathLength(commands);
+        Assertions.assertEquals(103, count);
+    }
+
     Day02Task sut;
 }
