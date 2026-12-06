@@ -141,5 +141,117 @@ public class Day03TaskTest {
         Assertions.assertEquals(30, sut.getCountOfSquares(map));
     }
 
+    @Test
+    public void test__part2__01() {
+        String[] map = new String[]{
+                "#...#",
+                ".....",
+                ".....",
+                ".....",
+                "#...#",
+        };
+
+        Assertions.assertEquals(1, sut.getCountOfRotatedSquares(map));
+    }
+
+    @Test
+    public void test__part2__02() {
+        String[] map = new String[]{
+                ".#...",
+                "....#",
+                ".....",
+                "#....",
+                "...#.",
+        };
+
+        Assertions.assertEquals(1, sut.getCountOfRotatedSquares(map));
+    }
+
+    @Test
+    public void test__part2__03() {
+        String[] map = new String[]{
+                "..#..",
+                ".....",
+                "#...#",
+                ".....",
+                "..#..",
+        };
+
+        Assertions.assertEquals(1, sut.getCountOfRotatedSquares(map));
+    }
+
+    @Test
+    public void test__part2__04() {
+        String[] map = new String[]{
+                "....#..",
+                ".......",
+                "#......",
+                ".......",
+                "......#",
+                ".......",
+                "..#....",
+        };
+
+        Assertions.assertEquals(1, sut.getCountOfRotatedSquares(map));
+    }
+
+    @Test
+    public void test__part2__05() {
+        String[] map = new String[]{
+                "#..#..#",
+                ".......",
+                ".......",
+                "#..#..#",
+                ".......",
+                ".......",
+                "#..#..#",
+        };
+
+        Assertions.assertEquals(6, sut.getCountOfRotatedSquares(map));
+    }
+
+    @Test
+    public void test__part2__06() {
+        String[] map = new String[]{
+                "..#....",
+                "....#..",
+                ".#....#",
+                "...#...",
+                "#....#.",
+                "..#....",
+                "....#..",
+        };
+
+        Assertions.assertEquals(6, sut.getCountOfRotatedSquares(map));
+    }
+
+    @Test
+    public void test__part2__07() {
+        String[] map = new String[]{
+                "#.###",
+                ".##.#",
+                "##.##",
+                ".#.#.",
+                ".##.#",
+        };
+
+        Assertions.assertEquals(5, sut.getCountOfRotatedSquares(map));
+    }
+
+    @Test
+    public void test__part2__08() {
+        String[] map = new String[]{
+                "#######",
+                "#######",
+                "#######",
+                "#######",
+                "#######",
+                "#######",
+                "#######",
+        };
+
+        Assertions.assertEquals(196, sut.getCountOfRotatedSquares(map));
+    }
+
     private Day03Task sut;
 }
