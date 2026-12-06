@@ -20,8 +20,8 @@ public class Day03Run {
         }
 
         var task = new Day03Task();
-        System.out.println(task.getCountOfSquares(map));
+        System.out.println(task.getCountOfSquares(map, false));
 
-        System.out.println(task.getCountOfRotatedSquares(map));
+        System.out.println(task.getCountOfSquares(map, true));
     }
 }
