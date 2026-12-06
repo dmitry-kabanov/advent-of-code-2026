@@ -19,11 +19,9 @@ public class Day03Run {
             throw new RuntimeException(e);
         }
 
-        String[] mapString = map.toArray(String[]::new);
-
         var task = new Day03Task();
-        System.out.println(task.getCountOfSquares(mapString));
+        System.out.println(task.getCountOfSquares(map));
 
-        System.out.println(task.getCountOfRotatedSquares(mapString));
+        System.out.println(task.getCountOfRotatedSquares(map));
     }
 }
